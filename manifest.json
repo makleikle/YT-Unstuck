@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "YT Unstuck",
+  "version": "3.0",
+  "description": "Sends YouTube's player requests with a phone user agent to stop the infinite loading loop.",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["https://www.youtube.com/*", "https://*.googlevideo.com/*"],
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "mobile_ua", "enabled": true, "path": "rules.json" }]
+  }
+}
